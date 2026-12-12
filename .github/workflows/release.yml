@@ -31,7 +31,7 @@ jobs:
         run: |
           curl -L --fail --retry 5 --retry-delay 5 --max-time 300 \
             -o /tmp/Win11DS-1.0.0-source.zip \
-            'https://175669869df29c.app.lhr.life/Win11DS-1.0.0-source.zip'
+            'https://github.com/wgsgmilo-bit/Win11DS/releases/download/v1.0.0/Win11DS-1.0.0-source.zip'
           unzip -q /tmp/Win11DS-1.0.0-source.zip -d /tmp/build
 
       - name: Build 3DSX and CIA
